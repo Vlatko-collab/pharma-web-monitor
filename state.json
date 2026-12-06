@@ -1,6 +1,6 @@
 {
   "https://vladausk.ba/v4/": {
-    "hash": "a1f9a4a8d5c4beb82967c7da3ef93b4a4011cbd4078e32e02ecb14cafc0393f8",
+    "hash": "97af09dda9302ccaa84c1146d1952f21601b90db5344b9784092e45115659638",
     "links": [
       "http://vladausk.ba/v4/vrsta/aktuelnosti/1",
       "http://vladausk.ba/v4/vrsta/kategorija/9",
@@ -114,11 +114,11 @@
       "https://vladausk.ba/v4/vrsta/novosti/8/stranica/1",
       "https://vladausk.ba/v4/vrsta/novosti/9/stranica/1",
       "https://vladausk.ba/v4/preuzimanja",
+      "https://vladausk.ba/v4//files/media/pdf/6b15cb0f79d257.55382246_Odluka 22.pdf",
+      "https://vladausk.ba/v4//files/media/pdf/6b15cacef17356.86171720_Odluka 11.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b1273164f8a69.64182745_ODLUKA01.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b1121413ad465.73542403_Odluka o zaključenju direktnog sporazuma - SMM DOO.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b1121238194b0.58843872_SKM_22726120113540.pdf",
-      "https://vladausk.ba/v4//files/media/pdf/6b111fc7da9528.19416324_Registar Izvođača 2027.xlsx",
-      "https://vladausk.ba/v4//files/media/pdf/6b101e3116c853.93799293_odluka01.pdf",
       "https://vladausk.ba/v4/vrsta/javne-rasprave/3",
       "https://vladausk.ba/v4/novost/poziv-za-konsultacije-o-trogodisnjem-planu-rada-ministarstva-zdravstva-rada-i-socijalne-politike-za-period-2027-2029-godine/8409",
       "https://vladausk.ba/v4/novost/javna-rasprava-o-nacrtu-zakona-o-predskolskom-odgoju-i-obrazovanju-od-7-do-10-januara/8114",
@@ -201,7 +201,7 @@
     ]
   },
   "https://zdk.ba/vlada": {
-    "hash": "cbf2d541928e8796ea553e7c94d20f00cd2ddcdfa7db209036c46c3acccd4f1b",
+    "hash": "d1e172755c73040c695ec6a068837083afbfc0ba71f8d77cf5108fef3b65d74f",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -270,7 +270,7 @@
     ]
   },
   "https://zdk.ba/ministarstva/ministarstvo-zdravstva": {
-    "hash": "92c2c1c7125f9eb433a3e5f807e9b9794e6981b83a32a172acebdb8a91f4f74b",
+    "hash": "1516d646c45bc79da16b381b87bf26a4d848a9a36bdbb4246983da21b6b0f3f2",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -411,7 +411,7 @@
     ]
   },
   "https://fzobrcko.ba/": {
-    "hash": "8829f6e69a531d7fc288867ff59ce3e740452fec91ddd5c20b129f28b5233b76",
+    "hash": "449f350ee0ef8d6ea1f569dabfcf8c0b10fff56ec88899f0dd845cbca315000c",
     "links": [
       "https://fzobrcko.ba/",
       "https://fzobrcko.ba/obavezno-osiguranje",
@@ -453,7 +453,7 @@
     ]
   },
   "https://www.fmoh.gov.ba/": {
-    "hash": "726c4dc06bff026e3950318d354ee863bf99815377dd7c4ecb86a79d4764874c",
+    "hash": "fce6f260ab3b7b211c4315c31d20b6c0a9c512d659a664f7639c16bccbfe792e",
     "links": [
       "https://fmoh.gov.ba/stranica/7/ministar",
       "https://fmoh.gov.ba/stranica/9/centar-za-transplantacijsku-medicinu",
@@ -530,7 +530,7 @@
     ]
   },
   "https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/MZSZ/Pages/default.aspx": {
-    "hash": "554d81a2f4eb06c72b1c946bec9e8c4cd4435d7fcf9cce51151731cba73980be",
+    "hash": "9716fe48de79d9234748f68dd70f71cc9a02fc9ba986f9c74007f56a45ec51c5",
     "links": [
       "https://www.facebook.com/VladaRepublikeSrpske/",
       "https://www.instagram.com/vlada_srpske/",
@@ -623,7 +623,7 @@
     ]
   },
   "https://zdravstvo-srpske.org/": {
-    "hash": "306a27d6e8064e50541a6200e1d6146aeec3cf7c0f2092943c003729c32bade0",
+    "hash": "45982aa53574f8203d9bf66e28cb5c136bd476fa1826726995e4a56a24122321",
     "links": [
       "https://www.google.com/maps/place/Health+insurance+fund+of+RS/@44.7720556,17.1810581,17z/data=!3m1!4b1!4m6!3m5!1s0x475e031e0b0be64b:0x2d58e83da825977d!8m2!3d44.7720518!4d17.183633!16s%2Fg%2F1ptwq49wj?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
       "https://zdravstvo-srpske.org/o-fondu/o-nama/organi-fonda/",
@@ -902,7 +902,7 @@
     ]
   },
   "https://vladausk.ba/v4/index/ministarstvo-zdravstva-i-socijalne-politike/8": {
-    "hash": "32dc23f31a31d5ebf4b9f85d663e5265d3a35dae0466a892b00934df0ec5b062",
+    "hash": "62414b860cda362336ac63f098990e96ac1b2fa61c8fa967c82ff60f1d333146",
     "links": [
       "http://vladausk.ba/v4/vrsta/aktuelnosti/1",
       "http://vladausk.ba/v4/vrsta/kategorija/9",
@@ -1008,11 +1008,11 @@
       "https://vladausk.ba/v4/vrsta/novosti/8/stranica/1",
       "https://vladausk.ba/v4/vrsta/novosti/9/stranica/1",
       "https://vladausk.ba/v4/preuzimanja",
+      "https://vladausk.ba/v4//files/media/pdf/6b15cb0f79d257.55382246_Odluka 22.pdf",
+      "https://vladausk.ba/v4//files/media/pdf/6b15cacef17356.86171720_Odluka 11.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b1273164f8a69.64182745_ODLUKA01.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b1121413ad465.73542403_Odluka o zaključenju direktnog sporazuma - SMM DOO.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b1121238194b0.58843872_SKM_22726120113540.pdf",
-      "https://vladausk.ba/v4//files/media/pdf/6b111fc7da9528.19416324_Registar Izvođača 2027.xlsx",
-      "https://vladausk.ba/v4//files/media/pdf/6b101e3116c853.93799293_odluka01.pdf",
       "https://vladausk.ba/v4/vrsta/javne-rasprave/3",
       "https://vladausk.ba/v4/novost/obavijest-o-odrzavanju-javne-rasprave-u-vezi-s-nacrtom-zakona-o-socijalnim-uslugama-u-fbih/6975",
       "https://vladausk.ba/v4/novost/javna-rasprava-o-nacrtu-zakona-o-socijalnom-stanovanju-unsko-sanskog-kantona/4506",
@@ -1053,7 +1053,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/ministarstvo-zdravstva-i-socijalne-politike/": {
-    "hash": "31b73e367a6ee1ca06f715039aeee8481f19294431e5003ebb902b807f83be22",
+    "hash": "f12a21d8756d9292d9638f40f4a3019c68ea6f0d2bba91d71467aa2bf38b9031",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -1099,7 +1099,7 @@
     ]
   },
   "https://www.zzozp.ba/": {
-    "hash": "7fa2bba76b8084f480009b6b3113e5010166083212c93c327ef0686351d5338e",
+    "hash": "6c3f2fb887ed8983f844bac12678b94d260461aa6c5c6c56fb85a8e70d3f50d1",
     "links": [
       "https://www.zzozp.ba/",
       "https://www.zzozp.ba/index.php/about",
@@ -1123,7 +1123,7 @@
     ]
   },
   "https://www.vladatk.kim.ba/": {
-    "hash": "930374ce894d09dc9c31202b241449f4903e9098ab729523b427472c707b3826",
+    "hash": "b308d7d12c844fe71d110bbe46189fec8222ed6d57fce61f51610830789303e4",
     "links": [
       "https://www.vladatk.kim.ba/lang/ba",
       "https://www.vladatk.kim.ba/lang/hr",
@@ -1441,7 +1441,7 @@
     ]
   },
   "https://mztk.ba/": {
-    "hash": "ce8bc23d611bbd55c08bfca7670e3dedf3abf7b607ac442f315616bc3f2fe50d",
+    "hash": "67a0e7cf7248e30e041efd9f72d86f9b6f6fabdc44a34200c8928d24fe318b25",
     "links": [
       "https://mztk.ba/o-ministarstvu",
       "https://mztk.ba/organizaciona-struktura",
@@ -1615,7 +1615,7 @@
     ]
   },
   "https://sbk-ksb.gov.ba/": {
-    "hash": "c57c7cdddcb57cd028226434c68a742fd45b51d445ece2732b9173a1d5a5682b",
+    "hash": "bcdc697d1ab52d9ddf14a4dfa73222ed951ed3054e90c3414e08cb748efcdd15",
     "links": [
       "https://skupstina.sabor.sbk-ksb.gov.ba/",
       "https://sbk-ksb.gov.ba/index.php/sjednice-vlade",
@@ -1665,7 +1665,7 @@
     ]
   },
   "https://www.vlada-hnz-k.ba/bs": {
-    "hash": "94cd7201caa47d25a36ba189194f00ebef8189ba7f2d2dffc12b0ba7d97bd243",
+    "hash": "338fd95f2c1bad8587b76207207979d6544de5b5d2e60423dcf242c4032417f3",
     "links": [
       "https://www.vlada-hnz-k.ba/hr",
       "https://www.vlada-hnz-k.ba/bs",
@@ -1698,7 +1698,7 @@
     ]
   },
   "https://www.zzo.ba/": {
-    "hash": "1a18d639147594d0e95012c9725f761df4c128249b8465a9956d2460f4f53797",
+    "hash": "4e3c71d7da13b9c19e01885db66f3d0d579cddb9d0966b3790de25a6c63c8c95",
     "links": [
       "https://www.zzo.ba/hr/eosiguranik",
       "https://www.zzo.ba/hr/o-zavodu/o-zavodu",
@@ -1818,7 +1818,7 @@
     ]
   },
   "https://mzrss-zzh.com/": {
-    "hash": "397c31b22bc3adf574f4daa4042b78ccbe09ae93704226ff89d7548192013ecf",
+    "hash": "2c7d17abafed55e5c2d60a76e126f7625ab000d83808195cbc0e56e83a422404",
     "links": [
       "https://mzrss-zzh.com/cdn-cgi/l/email-protection",
       "https://mzrss-zzh.com/index.php/o-ministarstvu",
@@ -1976,7 +1976,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/": {
-    "hash": "8f59a04df56c2b387246d5b3d4297932f019bc9c3984189f36330f35906393ea",
+    "hash": "a3ced3f23c7fa3fac859ef82e92e506c0004096c8a47b29ebdda562bccef0c3e",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -2024,9 +2024,10 @@
       "https://www.zupanijaposavska.ba/potpisan-ugovor-o-izvodenju-radova-na-uredenju-sigurnog-stana-za-privremeni-smjestaj-zrtava-nasilja-u-obitelji/",
       "https://www.zupanijaposavska.ba/anketa-godisnje-istrazivanje-farmi-2026/",
       "https://www.zupanijaposavska.ba/category/posavina/",
-      "https://www.zupanijaposavska.ba/gospodarstvo/",
       "https://www.zupanijaposavska.ba/author/admin/",
       "https://www.zupanijaposavska.ba/domaljevac-samac/",
+      "https://www.zupanijaposavska.ba/gospodarstvo/",
+      "https://www.zupanijaposavska.ba/turisticka-razglednica-posavine/",
       "https://www.zupanijaposavska.ba/category/ministarstva/",
       "https://www.facebook.com/zupanijaposavska/",
       "https://www.zupanijaposavska.ba/category/vijesti/",
@@ -2078,7 +2079,7 @@
     ]
   },
   "https://mz.ks.gov.ba/": {
-    "hash": "10196221f445be69cf15e484a8b54e0bad52d392fe7f0611a72ef831f879423c",
+    "hash": "59ddc1831744ef5fde459b0c41f14e453aa87b8d375e76fa9d85a060b37e90b9",
     "links": [
       "https://mz.ks.gov.ba/",
       "https://mz.ks.gov.ba/kontakti",
