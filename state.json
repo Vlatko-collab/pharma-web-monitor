@@ -1,6 +1,6 @@
 {
   "https://vladausk.ba/v4/": {
-    "hash": "97af09dda9302ccaa84c1146d1952f21601b90db5344b9784092e45115659638",
+    "hash": "09ae1745a5f57d10082abafdef8d924165a37bdb7ca4120033484a78709b6d0c",
     "links": [
       "http://vladausk.ba/v4/vrsta/aktuelnosti/1",
       "http://vladausk.ba/v4/vrsta/kategorija/9",
@@ -114,11 +114,11 @@
       "https://vladausk.ba/v4/vrsta/novosti/8/stranica/1",
       "https://vladausk.ba/v4/vrsta/novosti/9/stranica/1",
       "https://vladausk.ba/v4/preuzimanja",
+      "https://vladausk.ba/v4//files/media/pdf/6b16b347334000.48315557_odluka01.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b15cb0f79d257.55382246_Odluka 22.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b15cacef17356.86171720_Odluka 11.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b1273164f8a69.64182745_ODLUKA01.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b1121413ad465.73542403_Odluka o zaključenju direktnog sporazuma - SMM DOO.pdf",
-      "https://vladausk.ba/v4//files/media/pdf/6b1121238194b0.58843872_SKM_22726120113540.pdf",
       "https://vladausk.ba/v4/vrsta/javne-rasprave/3",
       "https://vladausk.ba/v4/novost/poziv-za-konsultacije-o-trogodisnjem-planu-rada-ministarstva-zdravstva-rada-i-socijalne-politike-za-period-2027-2029-godine/8409",
       "https://vladausk.ba/v4/novost/javna-rasprava-o-nacrtu-zakona-o-predskolskom-odgoju-i-obrazovanju-od-7-do-10-januara/8114",
@@ -201,7 +201,7 @@
     ]
   },
   "https://zdk.ba/vlada": {
-    "hash": "0e2deffd433e568973a38fc0d940834a81ad4715964b32947a90fbbe5e351564",
+    "hash": "1834f6bb1d305d8f7ea05254e7e37de867016ab13809bd417a2e8337b999b891",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -270,7 +270,7 @@
     ]
   },
   "https://zdk.ba/ministarstva/ministarstvo-zdravstva": {
-    "hash": "ad8bfcf511af936201c33f9df815bc8aedb2cd186f6587390d5bac4b73a9a34b",
+    "hash": "1a8dc6b56e7515934e25886e8828b578091a388f9ed84d2c105a8e0d736a3e1d",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -411,7 +411,7 @@
     ]
   },
   "https://fzobrcko.ba/": {
-    "hash": "0043eb2bbe43f2b1c2bee768f07e80f0481e8bd5ad71f39acb3c1855471b64f6",
+    "hash": "81e86246193291280210fbde787eb1e1a6f866833bd4344d5544aa6ab1530e0a",
     "links": [
       "https://fzobrcko.ba/",
       "https://fzobrcko.ba/obavezno-osiguranje",
@@ -453,7 +453,7 @@
     ]
   },
   "https://www.fmoh.gov.ba/": {
-    "hash": "48c318627b00b67024eb8915549fd945b4003d06effe45bd4a2a23fd466ab65b",
+    "hash": "75c58f4d10dcf83f1b357f89876bfe66b66401ede33331cc47be1c72f41821b8",
     "links": [
       "https://fmoh.gov.ba/stranica/7/ministar",
       "https://fmoh.gov.ba/stranica/9/centar-za-transplantacijsku-medicinu",
@@ -530,7 +530,7 @@
     ]
   },
   "https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/MZSZ/Pages/default.aspx": {
-    "hash": "cfc2671b50a27ee2621f6f63d8d663d3b3fbdd7686787977149ba1383b8d62a0",
+    "hash": "1a3113de3a5b77f50b876ebc212d6198ff508d492aa9b8ca1e7e3c0e38943bb6",
     "links": [
       "https://www.facebook.com/VladaRepublikeSrpske/",
       "https://www.instagram.com/vlada_srpske/",
@@ -623,7 +623,7 @@
     ]
   },
   "https://zdravstvo-srpske.org/": {
-    "hash": "22b27cd76ad51e08827aaca264e4e385673a56794ff6283b61ddd1df60e3e2cd",
+    "hash": "7da3a1803eeb6173b7cef951c2315104200f418e7a9d08aab83702241e97fe3f",
     "links": [
       "https://www.google.com/maps/place/Health+insurance+fund+of+RS/@44.7720556,17.1810581,17z/data=!3m1!4b1!4m6!3m5!1s0x475e031e0b0be64b:0x2d58e83da825977d!8m2!3d44.7720518!4d17.183633!16s%2Fg%2F1ptwq49wj?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
       "https://zdravstvo-srpske.org/o-fondu/o-nama/organi-fonda/",
@@ -688,11 +688,11 @@
       "https://zdravstvo-srpske.org/wp-content/uploads/2026/06/Procedura-ostvarivanja-prava-na-transplantaciju-u-inostranstvu.pdf",
       "https://zdravstvo-srpske.org/e-usluge/e-servis/",
       "https://zdravstvo-srpske.org/wp-content/uploads/2026/03/Lista-cekanja-osiguranih-lica-FZO-na-ambulantne-usluge-radioloske-dijagnostike-MR-i-KT-1.pdf",
+      "https://zdravstvo-srpske.org/2026/12/07/obavjestenje-za-zdravstvene-ustanove-novi-cjenovnik-od-1-1-2027/",
       "https://zdravstvo-srpske.org/2026/12/04/predstavnici-fzo-rs-na-strucnoj-konferenciji-u-sarajevu-prosirenje-prava-i-poboljsanje-dostupnosti-zdravstvene-zastite-prioriteti-fonda/",
       "https://zdravstvo-srpske.org/2026/12/02/pojednostavljena-procedura-za-nipt-trudnice-vise-nece-morati-da-placaju-test-pa-da-cekaju-na-refundaciju/",
       "https://zdravstvo-srpske.org/2026/11/26/fzo-rs-i-slovenacki-zavod-razmijenili-iskustva-o-kontroli-bolovanja/",
       "https://zdravstvo-srpske.org/2026/11/20/od-e-recepta-do-aplikacije-moje-zdravstvo-pa-do-komisija-za-bolovanja-sta-je-izis-promijenio-za-osiguranike-i-ljekare/",
-      "https://zdravstvo-srpske.org/2026/11/06/idete-na-kontrolu-prethodne-nalaze-potrazite-u-aplikaciji-moje-zdravstvo/",
       "https://zdravstvo-srpske.org/category/vijesti/",
       "https://zdravstvo-srpske.org/wp-content/uploads/2026/11/Untitled-design2-1.mp4",
       "https://zdravstvo-srpske.org/wp-content/uploads/2026/11/Untitled-design1.mp4",
@@ -723,7 +723,7 @@
     ]
   },
   "https://www.zzobpk.ba/": {
-    "hash": "15e7dc28fc92086a74648365f341e3db7dce9e8afc497773e78a61bb74fb5d16",
+    "hash": "3e3f7fd96cdae1f10e1b698a97b1d80d260efb5c49355f265677ba30df19003c",
     "links": [
       "https://www.zzobpk.ba/",
       "https://www.zzobpk.ba/zdravstvenoosiguranje/",
@@ -755,7 +755,7 @@
     ]
   },
   "https://vlada.ks.gov.ba/": {
-    "hash": "e752ed4e1e8ecb8db2312944398d908b1c1eb275dffba14f5db3f43f917e3521",
+    "hash": "da73932f27852e64498f324e17c07b663df45fbbac2b3ee27f1c610631ab0df8",
     "links": [
       "https://vlada.ks.gov.ba/",
       "https://www.facebook.com/vladakantonasarajevo/",
@@ -836,6 +836,7 @@
       "https://vlada.ks.gov.ba/node/128511",
       "https://vlada.ks.gov.ba/node/128506",
       "https://vlada.ks.gov.ba/node/128474",
+      "https://vlada.ks.gov.ba/node/128561",
       "https://vlada.ks.gov.ba/node/128542",
       "https://vlada.ks.gov.ba/node/128531",
       "https://vlada.ks.gov.ba/node/128406",
@@ -845,7 +846,6 @@
       "https://vlada.ks.gov.ba/aktuelnosti/konkursi/interni-oglas-za-popunu-radnog-mjesta-namjestenika-u-strucnoj-sluzbi-vlade-2",
       "https://vlada.ks.gov.ba/node/127233",
       "https://vlada.ks.gov.ba/node/127232",
-      "https://vlada.ks.gov.ba/node/127231",
       "https://vlada.ks.gov.ba/web-kamera/ars-aevi-kamera1",
       "https://vlada.ks.gov.ba/web-kamera/ars-aevi-kamera2",
       "https://digitalnaplatforma.ks.gov.ba/portal/apps/dashboards/77fd275cdaf245d2bc95b14a80c2ba43",
@@ -902,7 +902,7 @@
     ]
   },
   "https://vladausk.ba/v4/index/ministarstvo-zdravstva-i-socijalne-politike/8": {
-    "hash": "62414b860cda362336ac63f098990e96ac1b2fa61c8fa967c82ff60f1d333146",
+    "hash": "f680ec1172d6516f171d47392d67bae1ce82270d2635492310d0bcd64d622bc7",
     "links": [
       "http://vladausk.ba/v4/vrsta/aktuelnosti/1",
       "http://vladausk.ba/v4/vrsta/kategorija/9",
@@ -1008,11 +1008,11 @@
       "https://vladausk.ba/v4/vrsta/novosti/8/stranica/1",
       "https://vladausk.ba/v4/vrsta/novosti/9/stranica/1",
       "https://vladausk.ba/v4/preuzimanja",
+      "https://vladausk.ba/v4//files/media/pdf/6b16b347334000.48315557_odluka01.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b15cb0f79d257.55382246_Odluka 22.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b15cacef17356.86171720_Odluka 11.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b1273164f8a69.64182745_ODLUKA01.pdf",
       "https://vladausk.ba/v4//files/media/pdf/6b1121413ad465.73542403_Odluka o zaključenju direktnog sporazuma - SMM DOO.pdf",
-      "https://vladausk.ba/v4//files/media/pdf/6b1121238194b0.58843872_SKM_22726120113540.pdf",
       "https://vladausk.ba/v4/vrsta/javne-rasprave/3",
       "https://vladausk.ba/v4/novost/obavijest-o-odrzavanju-javne-rasprave-u-vezi-s-nacrtom-zakona-o-socijalnim-uslugama-u-fbih/6975",
       "https://vladausk.ba/v4/novost/javna-rasprava-o-nacrtu-zakona-o-socijalnom-stanovanju-unsko-sanskog-kantona/4506",
@@ -1053,7 +1053,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/ministarstvo-zdravstva-i-socijalne-politike/": {
-    "hash": "440dbfa0e90bb20e00b20e1a8e7a8c3b7be4b598279a50970b12d346cf3ed1ab",
+    "hash": "e3137155f7efe3aa5eb1e777a04fab64d88a8f73d00b80f9f0b931b435230eb4",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -1099,7 +1099,7 @@
     ]
   },
   "https://www.zzozp.ba/": {
-    "hash": "05a8009069f250e280e66045bac408878ac03b0732be55d5097a224ba2ea8012",
+    "hash": "09d851e471cda8f71b13112a7e65203908b90ccc4c2b3c54c4e5c4482849a7f5",
     "links": [
       "https://www.zzozp.ba/",
       "https://www.zzozp.ba/index.php/about",
@@ -1123,7 +1123,7 @@
     ]
   },
   "https://www.vladatk.kim.ba/": {
-    "hash": "563dc63e1c7d05615d0924f9620d83369e20cbdb352e7a30ca6232a69b500eac",
+    "hash": "20ec948c90e2b959ef3aa112a7c4fdf3a8bbf12b7945cc68ece32a63ae7a51c2",
     "links": [
       "https://www.vladatk.kim.ba/lang/ba",
       "https://www.vladatk.kim.ba/lang/hr",
@@ -1219,14 +1219,14 @@
       "https://www.vladatk.kim.ba/clanak/informacija-sa-89-redovne-sjednice-vlade-tuzlanskog-kantona-2",
       "https://www.vladatk.kim.ba/clanak/saziv-90-redovne-sjednice-vlade-tuzlanskog-kantona-1",
       "https://www.vladatk.kim.ba/clanak/informacija-sa-89-redovne-sjednice-vlade-tuzlanskog-kantona-1",
+      "https://www.vladatk.kim.ba/clanak/vise-od-532000-km-za-uredenje-setalista-u-zivinicama-i-javnu-rasvjetu-u-srebreniku",
+      "https://www.vladatk.kim.ba/clanak/ministar-imsirovic-odrzao-prve-radne-sastanke-s-direktorima-zdravstvenih-institucija",
       "https://www.vladatk.kim.ba/clanak/obavjestenje-o-terminu-potpisivanja-ugovora-o-stipendiranju-za-ucenikestudente-sa-invaliditetom",
       "https://www.vladatk.kim.ba/clanak/program-obiljezavanja-dana-nauke-u-federaciji-bosne-i-hercegovine",
       "https://www.vladatk.kim.ba/clanak/uprava-policije-istrazitelji-sektora-kriminalisticke-policije-otkrili-pocinioce-svih-13-prijavljenih-racunalnih-prevara",
       "https://www.vladatk.kim.ba/clanak/ministarstvo-trgovine-turizma-i-saobracaja-tk-objavljuje-odluku-o-utvrdivanju-konacne-liste-o-odobravanju-finansijskih-sredstava-korisnicima-sa-iznosima-i-namjenom-javna-turisticka",
       "https://www.vladatk.kim.ba/clanak/ministarstvo-privrede-u-evropskom-projektu-iambridge-za-siru-primjenu-aditivne-proizvodnje",
       "https://www.vladatk.kim.ba/clanak/sastanak-sa-predstavnicima-borackih-saveza-tuzlanskog-kantona",
-      "https://www.vladatk.kim.ba/clanak/obavijest-za-vozace-2",
-      "https://www.vladatk.kim.ba/clanak/uprava-policije-mup-tk-planske-aktivnosti-na-sprecavanju-zloupotrebe-opojnih-droga",
       "https://www.vladatk.kim.ba/kategorija/novosti-iz-ministarstava",
       "https://www.vladatk.kim.ba/clanak/komisija-za-izbor-obavjestenje-o-izmjeni-liste-za-cin-policajac-u-upravi-policije-mup-tk-koji-su-zadovoljili-na-pisanom-testu",
       "https://www.vladatk.kim.ba/clanak/komisija-za-izbor-obavjestenje-o-rezultatima-odrzanog-pisanog-testa-za-cin-policajac-u-upravi-policije-mup-tk-1",
@@ -1440,7 +1440,7 @@
     ]
   },
   "https://mztk.ba/": {
-    "hash": "08688875dbae5f610d53c318d44bff2684a2c2535371c983ed9bcb9196d5cd39",
+    "hash": "a0167fdfc35d16c26ecdd6b40263a6dcb1847e711613c7316a5a03eb9da5dc8f",
     "links": [
       "https://mztk.ba/o-ministarstvu",
       "https://mztk.ba/organizaciona-struktura",
@@ -1614,7 +1614,7 @@
     ]
   },
   "https://sbk-ksb.gov.ba/": {
-    "hash": "52a2d01ba1911991028c92058ab443bba74857937e2c3154e983a7c3e5c02238",
+    "hash": "48db3b37d6f5ed596d006fdb518d81d70878a88da92113413b38f8ace25494d0",
     "links": [
       "https://skupstina.sabor.sbk-ksb.gov.ba/",
       "https://sbk-ksb.gov.ba/index.php/sjednice-vlade",
@@ -1664,7 +1664,7 @@
     ]
   },
   "https://www.vlada-hnz-k.ba/bs": {
-    "hash": "e7381583b066ec8705e082389573eb594919f7690364aefd2aa1360d5fa23f26",
+    "hash": "e36f242ee08fd19b0b6b06e3b422be93eb68bf57741aa48fa001e143301a6f60",
     "links": [
       "https://www.vlada-hnz-k.ba/hr",
       "https://www.vlada-hnz-k.ba/bs",
@@ -1697,7 +1697,7 @@
     ]
   },
   "https://www.zzo.ba/": {
-    "hash": "112f74c4d96ee52e2ca74388a63fc6c2b48fb4f0a2bbfcb8f8bfc23f9a760331",
+    "hash": "23e14a6d251bac88d43293cb040c9ed326c95903db2a88d6fdd5e16dda08694e",
     "links": [
       "https://www.zzo.ba/hr/eosiguranik",
       "https://www.zzo.ba/hr/o-zavodu/o-zavodu",
@@ -1817,7 +1817,7 @@
     ]
   },
   "https://mzrss-zzh.com/": {
-    "hash": "6fbb88097c126c9523a15b82e2b4cec08e0733279dbf2756f76a5d74dda972ed",
+    "hash": "d96dfe9a318f4f2065f67609df64ee95f23bfbd75eacf4926af8de092745f48a",
     "links": [
       "https://mzrss-zzh.com/cdn-cgi/l/email-protection",
       "https://mzrss-zzh.com/index.php/o-ministarstvu",
@@ -1923,7 +1923,7 @@
     ]
   },
   "https://zzofbih.ba/": {
-    "hash": "9adf412d6cab7c5cbc8b238af7cb95df7778d67819bf8f994fe163aad401ef53",
+    "hash": "9b1137cb5ff70d3abce9b60d1afad90759498e7cb85cc1302a648ccd3736389e",
     "links": [
       "https://goo.gl/maps/QAqdmbVHvWjXdgoH6",
       "https://zzofbih.ba/",
@@ -1950,12 +1950,12 @@
       "https://zzofbih.ba/wp-content/uploads/2026/02/Refundiranje-novca.mp4",
       "https://zzofbih.ba/wp-content/uploads/2026/02/Lijecenje-u-inostranstvu.mp4",
       "https://zzofbih.ba/wp-content/uploads/2026/02/Biomedicinski-pomognuta-oplodnja.mp4",
+      "https://zzofbih.ba/privremeni-trajni-prekid-u-prometu-lijekova-stanje-sa-datumom-07-12-2026/",
       "https://zzofbih.ba/privremeni-trajni-prekid-u-prometu-lijekova-stanje-sa-datumom-13-11-2026-2/",
       "https://zzofbih.ba/privremeni-trajni-prekid-u-prometu-lijekova-stanje-sa-datumom-13-11-2026/",
       "https://zzofbih.ba/privremeni-trajni-prekid-u-prometu-lijekova-stanje-sa-datumom-14-09-2026-06-11-2026/",
       "https://zzofbih.ba/privremeni-trajni-prekid-u-prometu-lijekova-stanje-sa-datumom-14-09-2026-30-10-2026/",
       "https://zzofbih.ba/privremeni-trajni-prekid-u-prometu-lijekova-stanje-sa-datumom-14-09-2026-17-09-2026-24-09-2026-02-10-2026-12-10-2026-i-23-10-2026/",
-      "https://zzofbih.ba/privremeni-trajni-prekid-u-prometu-lijekova-stanje-sa-datumom-14-09-2026-17-09-2026-24-09-2026-02-10-2026-i-12-10-2026/",
       "https://www.kzzosa.ba/",
       "https://www.zzo.ba/",
       "http://www.zzohbz.ba/",
@@ -1975,7 +1975,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/": {
-    "hash": "b5d9b965c6b93b67cecbd97d1bac7647e83c5cac828aa1228b12edc91ad488a7",
+    "hash": "154a85ebd7c45dffee7cd56ac9a161fedd7803909a37582f5a83a0cb2f6a7751",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -2025,7 +2025,7 @@
       "https://www.zupanijaposavska.ba/category/posavina/",
       "https://www.zupanijaposavska.ba/author/admin/",
       "https://www.zupanijaposavska.ba/turisticka-razglednica-posavine/",
-      "https://www.zupanijaposavska.ba/gospodarstvo/",
+      "https://www.zupanijaposavska.ba/domaljevac-samac/",
       "https://www.zupanijaposavska.ba/category/ministarstva/",
       "https://www.facebook.com/zupanijaposavska/",
       "https://www.zupanijaposavska.ba/category/vijesti/",
@@ -2077,7 +2077,7 @@
     ]
   },
   "https://mz.ks.gov.ba/": {
-    "hash": "3d3e443c653cef47117e4336de1446b0b2d81ad5ef73d259ed1272c263a48827",
+    "hash": "df7dfcbb4c2b68944051f77154740fe479f51dc53fcd2ad2941439e832aba3bf",
     "links": [
       "https://mz.ks.gov.ba/",
       "https://mz.ks.gov.ba/kontakti",
