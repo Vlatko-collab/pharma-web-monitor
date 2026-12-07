@@ -201,7 +201,7 @@
     ]
   },
   "https://zdk.ba/vlada": {
-    "hash": "3c550dd1f066d69abcec2fbd07f067fbbc0bc564f66ba4b887d6017a4dd22e6b",
+    "hash": "0e2deffd433e568973a38fc0d940834a81ad4715964b32947a90fbbe5e351564",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -270,7 +270,7 @@
     ]
   },
   "https://zdk.ba/ministarstva/ministarstvo-zdravstva": {
-    "hash": "025bbe1470f8a9bb2b0db67928e6a57a277e10618cd9930ef0651fcc25bc7b9f",
+    "hash": "ad8bfcf511af936201c33f9df815bc8aedb2cd186f6587390d5bac4b73a9a34b",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -411,7 +411,7 @@
     ]
   },
   "https://fzobrcko.ba/": {
-    "hash": "c3d6dd7b6f4fdbff4459430b77e429064ad718af72ff77f24e19f0e622a9445d",
+    "hash": "0043eb2bbe43f2b1c2bee768f07e80f0481e8bd5ad71f39acb3c1855471b64f6",
     "links": [
       "https://fzobrcko.ba/",
       "https://fzobrcko.ba/obavezno-osiguranje",
@@ -453,7 +453,7 @@
     ]
   },
   "https://www.fmoh.gov.ba/": {
-    "hash": "a725230b2c3c341a6468ce47615c20d9536be4792d3818b2e610429c31b23f7a",
+    "hash": "48c318627b00b67024eb8915549fd945b4003d06effe45bd4a2a23fd466ab65b",
     "links": [
       "https://fmoh.gov.ba/stranica/7/ministar",
       "https://fmoh.gov.ba/stranica/9/centar-za-transplantacijsku-medicinu",
@@ -511,6 +511,7 @@
       "https://fmoh.gov.ba/projekti/10/projekat-unapredenja-zdravstvenih-sistema-hsip",
       "https://fmoh.gov.ba/projekti/11/program-eu4health",
       "https://fmoh.gov.ba/projekti/12/projekat-harmony",
+      "https://fmoh.gov.ba/post/579/trideset-edukatora-spremno-za-pocetak-edukacija-o-rodno-zasnovanom-nasilju-u-domovima-zdravlja-u-fbih",
       "https://fmoh.gov.ba/post/578/zavrsena-edukacija-32-zdravstvena-profesionalca-za-buduce-edukatore-u-oblasti-rodno-zasnovanog-nasilja",
       "https://fmoh.gov.ba/post/577/usvojena-lista-lijekova-fonda-solidarnosti-federacije-bih",
       "https://fmoh.gov.ba/post/576/sst-za-imunizaciju-preporucuje-nastavak-primjene-bcg-cjepiva-u-federaciji-bih",
@@ -520,7 +521,6 @@
       "https://fmoh.gov.ba/post/572/predstavnici-federalnog-ministarstva-zdravstva-na-svjetskom-samitu-o-ulaganju-u-dobrobit-djece-u-uzbekistanu",
       "https://fmoh.gov.ba/post/571/vise-od-60-domova-zdravlja-u-federaciji-bih-dobilo-opremu-vrijednu-oko-500.000-km",
       "https://fmoh.gov.ba/post/570/okrugli-stol-o-donorstvu-i-transplantacijskoj-medicini-regionalna-saradnja-kljucna-za-unapredenje-transplantacijskog-programa",
-      "https://fmoh.gov.ba/post/569/javni-poziv-za-raspodjelu-dijela-sredstava-tekuci-transfer-drugim-nivoima-vlasti-i-fondovima-transfer-za-sanaciju-zdravstvenih-ustanova-u-federaciji-bih",
       "https://covid19.fmoh.gov.ba/",
       "https://www.fmoh.gov.ba/news.php",
       "https://fmoh.gov.ba/stranica/zdravstveno-stanje-stanovnistva/?id=33",
@@ -530,7 +530,7 @@
     ]
   },
   "https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/MZSZ/Pages/default.aspx": {
-    "hash": "5fac46b53abbf5d82377e39786bf54222fab21cc0c48898d1893090ad1132015",
+    "hash": "cfc2671b50a27ee2621f6f63d8d663d3b3fbdd7686787977149ba1383b8d62a0",
     "links": [
       "https://www.facebook.com/VladaRepublikeSrpske/",
       "https://www.instagram.com/vlada_srpske/",
@@ -623,7 +623,7 @@
     ]
   },
   "https://zdravstvo-srpske.org/": {
-    "hash": "2d45d71eb616d479375154f588f564151f9ae422f004cdea003427c9a16307a1",
+    "hash": "22b27cd76ad51e08827aaca264e4e385673a56794ff6283b61ddd1df60e3e2cd",
     "links": [
       "https://www.google.com/maps/place/Health+insurance+fund+of+RS/@44.7720556,17.1810581,17z/data=!3m1!4b1!4m6!3m5!1s0x475e031e0b0be64b:0x2d58e83da825977d!8m2!3d44.7720518!4d17.183633!16s%2Fg%2F1ptwq49wj?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
       "https://zdravstvo-srpske.org/o-fondu/o-nama/organi-fonda/",
@@ -723,7 +723,7 @@
     ]
   },
   "https://www.zzobpk.ba/": {
-    "hash": "3e3f7fd96cdae1f10e1b698a97b1d80d260efb5c49355f265677ba30df19003c",
+    "hash": "15e7dc28fc92086a74648365f341e3db7dce9e8afc497773e78a61bb74fb5d16",
     "links": [
       "https://www.zzobpk.ba/",
       "https://www.zzobpk.ba/zdravstvenoosiguranje/",
@@ -755,7 +755,7 @@
     ]
   },
   "https://vlada.ks.gov.ba/": {
-    "hash": "9ab13afb583c79a498e139ddaf7bffb882db1f3c6f43e78aa42e34f62256c4c8",
+    "hash": "e752ed4e1e8ecb8db2312944398d908b1c1eb275dffba14f5db3f43f917e3521",
     "links": [
       "https://vlada.ks.gov.ba/",
       "https://www.facebook.com/vladakantonasarajevo/",
@@ -812,6 +812,7 @@
       "https://vlada.ks.gov.ba/preuzimanja/zahtjevi-obrasci",
       "https://vlada.ks.gov.ba/propisi/pojedinacni-akti-sluzbi",
       "https://vlada.ks.gov.ba/propisi/sluzbe",
+      "https://vlada.ks.gov.ba/node/128560",
       "https://vlada.ks.gov.ba/node/128559",
       "https://vlada.ks.gov.ba/node/128558",
       "https://vlada.ks.gov.ba/node/128556",
@@ -832,7 +833,6 @@
       "https://vlada.ks.gov.ba/node/128538",
       "https://vlada.ks.gov.ba/node/128536",
       "https://vlada.ks.gov.ba/node/128535",
-      "https://vlada.ks.gov.ba/node/128534",
       "https://vlada.ks.gov.ba/node/128511",
       "https://vlada.ks.gov.ba/node/128506",
       "https://vlada.ks.gov.ba/node/128474",
@@ -1053,7 +1053,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/ministarstvo-zdravstva-i-socijalne-politike/": {
-    "hash": "f700849fa2c7d2987f030d70cc87ed7c81f581b2dce2e8c33c69b621ca0a5cc6",
+    "hash": "440dbfa0e90bb20e00b20e1a8e7a8c3b7be4b598279a50970b12d346cf3ed1ab",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -1099,7 +1099,7 @@
     ]
   },
   "https://www.zzozp.ba/": {
-    "hash": "0dd620870dafc4cc1d0416894781684aa5a18c4a9b6f87e81093a29e7cee44df",
+    "hash": "05a8009069f250e280e66045bac408878ac03b0732be55d5097a224ba2ea8012",
     "links": [
       "https://www.zzozp.ba/",
       "https://www.zzozp.ba/index.php/about",
@@ -1123,7 +1123,7 @@
     ]
   },
   "https://www.vladatk.kim.ba/": {
-    "hash": "88599ffa68bb0be70ad503d3bd04b0fe606d92af24c0bcc47ab159a550957486",
+    "hash": "563dc63e1c7d05615d0924f9620d83369e20cbdb352e7a30ca6232a69b500eac",
     "links": [
       "https://www.vladatk.kim.ba/lang/ba",
       "https://www.vladatk.kim.ba/lang/hr",
@@ -1440,7 +1440,7 @@
     ]
   },
   "https://mztk.ba/": {
-    "hash": "7a316918b9dd53d3df1140174773939a329d9d55e3d5bdc5e51b4e675dfb96da",
+    "hash": "08688875dbae5f610d53c318d44bff2684a2c2535371c983ed9bcb9196d5cd39",
     "links": [
       "https://mztk.ba/o-ministarstvu",
       "https://mztk.ba/organizaciona-struktura",
@@ -1455,9 +1455,9 @@
       "https://mztk.ba/registar-zdravstvenih-ustanova-privatnih-ordinacija-apoteka-i-spec-trgovina-na-malo",
       "https://mztk.ba/javne-nabavke",
       "https://mztk.ba/Prevencija-i-zdravlje",
+      "https://mztk.ba/view-more/ministar-imsirovic-odrzao-prve-radne-sastanke-s-direktorima-zdravstvenih-institucija/213",
       "https://mztk.ba/view-more/javni-oglas-za-izbor-kandidata-za-pozicije-predsjednika-i-clanova-upravnog-odbora-jzu-opca-bolnica-dr-mustafa-beganovic-gracanica/212",
       "https://mztk.ba/view-more/javni-oglas-za-izbor-kandidata-za-pozicije-predsjednika-i-clanova-upravnog-odbora-zavoda-za-javno-zdravstvo-tuzlanskog-kantona/211",
-      "https://mztk.ba/view-more/strateska-platforma-strategija-razvoja-zdravstvenog-sistema-tuzlanskog-kantona-2026-2034-godina/207",
       "https://mztk.ba/aktivnosti",
       "https://mztk.ba/view-more/javni-oglas-za-izbor-i-imenovanje-kandidata-na-upraznjenu-poziciju-u-jzu-dom-zdravlja-banovici/200",
       "https://mztk.ba/view-more/odluka-o-utvrdivanju-kriterija-uslova-i-postupka-za-raspodjelu-i-pravdanje-sredstava-za-potrosacke-jedinice-11010003-troskovi-manifestacija/195",
@@ -1614,7 +1614,7 @@
     ]
   },
   "https://sbk-ksb.gov.ba/": {
-    "hash": "d2b5dfa466c43a46f8a331e7f3aefbdbdd8bd6202074ca029229dbf7efd499e0",
+    "hash": "52a2d01ba1911991028c92058ab443bba74857937e2c3154e983a7c3e5c02238",
     "links": [
       "https://skupstina.sabor.sbk-ksb.gov.ba/",
       "https://sbk-ksb.gov.ba/index.php/sjednice-vlade",
@@ -1664,7 +1664,7 @@
     ]
   },
   "https://www.vlada-hnz-k.ba/bs": {
-    "hash": "b012f48db79d7764b72c86a4ddb7c6fb6ac42ec42d4153d2ecc5b0ef998447e5",
+    "hash": "e7381583b066ec8705e082389573eb594919f7690364aefd2aa1360d5fa23f26",
     "links": [
       "https://www.vlada-hnz-k.ba/hr",
       "https://www.vlada-hnz-k.ba/bs",
@@ -1687,9 +1687,9 @@
       "https://www.vlada-hnz-k.ba/bs/portal/objava/edukacija-i-okrugli-stol-od-promocije-udomiteljstva-do-stvaranja-uslova-za-udomiteljstvo-1796374639227",
       "https://www.vlada-hnz-k.ba/bs/portal/objava/premijerka-buhac-i-ministar-bevanda-na-tradicionalnoj-citluckoj-bijelo-crvenoj-noci-1796366837516",
       "https://www.vlada-hnz-k.ba/bs/portal/?categorySlug=obavijesti-javni-pozivi-javne-nabavke-i-projekti",
+      "https://www.vlada-hnz-k.ba/bs//portal/objava/odluka-o-izboru-korisnika-sredstava-kapitalni-transferi-drugim-nivoima-vlasti-1796647855935",
       "https://www.vlada-hnz-k.ba/bs//portal/objava/odluka-o-odobravanju-dodjele-sredstava-za-podrsku-za-mladog-poljoprivrednika-1796367589091",
       "https://www.vlada-hnz-k.ba/bs//portal/objava/odluke-o-odobravanju-isplate-kantonalnih-novcanih-podrski-model-ostalih-vrsta-podrski-1796367641495",
-      "https://www.vlada-hnz-k.ba/bs//portal/objava/najpovoljniji-ponuac-za-rekonstrukciju-lokalnih-puteva-u-prozor-rami-1796111277882",
       "https://www.facebook.com/vladahnzk?mibextid=zLoPMf",
       "https://www.youtube.com/@Vlada.HNZ.K",
       "https://www.vlada-hnz-k.ba/cdn-cgi/l/email-protection",
@@ -1697,7 +1697,7 @@
     ]
   },
   "https://www.zzo.ba/": {
-    "hash": "0d36ce5f9186f1c4bc7831da9be63ac233870ace937729a52bb4cc6691392343",
+    "hash": "112f74c4d96ee52e2ca74388a63fc6c2b48fb4f0a2bbfcb8f8bfc23f9a760331",
     "links": [
       "https://www.zzo.ba/hr/eosiguranik",
       "https://www.zzo.ba/hr/o-zavodu/o-zavodu",
@@ -1817,7 +1817,7 @@
     ]
   },
   "https://mzrss-zzh.com/": {
-    "hash": "7f45d621037f656712612dc74cb11751eb27820d114cfbe40a95746c289a43bb",
+    "hash": "6fbb88097c126c9523a15b82e2b4cec08e0733279dbf2756f76a5d74dda972ed",
     "links": [
       "https://mzrss-zzh.com/cdn-cgi/l/email-protection",
       "https://mzrss-zzh.com/index.php/o-ministarstvu",
@@ -1848,7 +1848,7 @@
     ]
   },
   "https://www.kzzosa.ba/": {
-    "hash": "20bc9e56d67c363825f81e8320970fffb46ccb63da87fbf90a112ef138f0bd40",
+    "hash": "f225304eba1be0e164ec36e5669ffa716312e362b1a1bbeb5846c6f3f9a65065",
     "links": [
       "https://www.kzzosa.ba/pitanja/",
       "https://ezk.ezoblak.ba/",
@@ -1910,12 +1910,12 @@
       "https://www.kzzosa.ba/pocetna/kontakti-sluzbi",
       "https://www.kzzosa.ba/o-nama/",
       "https://www.kzzosa.ba/o-nama/novosti/",
+      "https://www.kzzosa.ba/prevencija-kao-prioritet-zzo-ks-nastavlja-finansiranje-hpv-vakcinacije-i-u-2027-godini/",
       "https://www.kzzosa.ba/zzo-ks-na-svecanoj-gala-veceri-amcham-bih-povodom-obiljezavanja-dva-znacajna-jubileja/",
       "https://www.kzzosa.ba/zzo-ks-savremene-terapije-dostupnije-pacijentima-lijecenje-blize-njihovom-domu/",
       "https://www.kzzosa.ba/zzo-ks-na-ii-nacionalnoj-konferenciji-pacijenata-u-bih-nove-terapije-veca-dostupnost-lijecenja-i-konkretna-podrska-oboljelima/",
       "https://www.kzzosa.ba/svjetski-dan-borbe-protiv-hiv-aids-a-pravovremeno-testiranje-i-prevencija-cuvaju-zdravlje/",
       "https://www.kzzosa.ba/sretan-25-novembar-2/",
-      "https://www.kzzosa.ba/zzo-ks-ulaganje-u-zdravlje-djece-ulaganje-u-buducnost/",
       "https://www.kzzosa.ba/",
       "https://www.facebook.com/KZZOSA",
       "https://lilium.ba",
@@ -1975,7 +1975,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/": {
-    "hash": "893beaa73ef76c233a41ed2a60e65519e4efb65b86cd636a115007c8cc9d59e4",
+    "hash": "b5d9b965c6b93b67cecbd97d1bac7647e83c5cac828aa1228b12edc91ad488a7",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -2023,9 +2023,9 @@
       "https://www.zupanijaposavska.ba/potpisan-ugovor-o-izvodenju-radova-na-uredenju-sigurnog-stana-za-privremeni-smjestaj-zrtava-nasilja-u-obitelji/",
       "https://www.zupanijaposavska.ba/anketa-godisnje-istrazivanje-farmi-2026/",
       "https://www.zupanijaposavska.ba/category/posavina/",
-      "https://www.zupanijaposavska.ba/domaljevac-samac/",
       "https://www.zupanijaposavska.ba/author/admin/",
       "https://www.zupanijaposavska.ba/turisticka-razglednica-posavine/",
+      "https://www.zupanijaposavska.ba/gospodarstvo/",
       "https://www.zupanijaposavska.ba/category/ministarstva/",
       "https://www.facebook.com/zupanijaposavska/",
       "https://www.zupanijaposavska.ba/category/vijesti/",
@@ -2037,7 +2037,7 @@
     ]
   },
   "https://zzozzh.com/": {
-    "hash": "98d01391c33cd0f3680150cb7d3df3f358fce8da54f3f3b890d9bc1abd76298e",
+    "hash": "a3d73b8eb344fe8305dc58257e4d84cadb1ba5af53115949a6f8e3e83c8a9df6",
     "links": [
       "https://zzozzh.com",
       "https://zzozzh.com/osnivanje-i-djelokrug-poslova1/",
@@ -2077,7 +2077,7 @@
     ]
   },
   "https://mz.ks.gov.ba/": {
-    "hash": "931e11b12a97a33cba6082a005a4a0fff503545521b950b1c82bff4aa75b08ff",
+    "hash": "3d3e443c653cef47117e4336de1446b0b2d81ad5ef73d259ed1272c263a48827",
     "links": [
       "https://mz.ks.gov.ba/",
       "https://mz.ks.gov.ba/kontakti",
@@ -2136,7 +2136,7 @@
     ]
   },
   "https://www.vladahbz.com/ministarstva/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/": {
-    "hash": "7ab14bda9eba90411761dac3244e87b472e1d02256789661999f8e12be9a503d",
+    "hash": "7de1831f711d410764ce9bffec97c57762b4e9070dad9c00a9edf8292f1f7057",
     "links": [
       "https://www.vladahbz.com/ministarstva/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/",
       "https://www.vladahbz.com/membership-login/",
