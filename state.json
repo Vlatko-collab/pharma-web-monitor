@@ -200,7 +200,7 @@
     ]
   },
   "https://zdk.ba/vlada": {
-    "hash": "ab699bce29ab437498d4d827ac511b6618745923a03b990b6c1d48a3fd7d3591",
+    "hash": "2ed98f8f3c39c286669352c1a59d8ccd2cd3597cd7e20b589a1b34a7b52f1a41",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -269,7 +269,7 @@
     ]
   },
   "https://zdk.ba/ministarstva/ministarstvo-zdravstva": {
-    "hash": "289d5a44e4accd31b0640b6373f5af41bbe0b0629eb61547bc80d1bfb342df89",
+    "hash": "acb54383cfae9936be2fc3432983d63fe37b6a5b8fbe0caae121094ab1b20175",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -452,7 +452,7 @@
     ]
   },
   "https://www.fmoh.gov.ba/": {
-    "hash": "c709e6e61b81a6a68a5feba00d4d8123dca9ba0872829f69cb533c55bac3e3fe",
+    "hash": "25e64fdbafea43f2a5baee29ecb960a84a87dabebbc2ffdd44a69e4915e01c4e",
     "links": [
       "https://www.fmoh.gov.ba/",
       "https://www.fmoh.gov.ba/stranica/7/ministar",
@@ -622,7 +622,7 @@
     ]
   },
   "https://zdravstvo-srpske.org/": {
-    "hash": "e75f2d970d164d9406acb3e120473e45a1b6aef7a81f84ecf86e405068771196",
+    "hash": "43599380b9c51a6e39826cbd062448595adcdabac09fcc3d088014e8c9384043",
     "links": [
       "https://www.google.com/maps/place/Health+insurance+fund+of+RS/@44.7720556,17.1810581,17z/data=!3m1!4b1!4m6!3m5!1s0x475e031e0b0be64b:0x2d58e83da825977d!8m2!3d44.7720518!4d17.183633!16s%2Fg%2F1ptwq49wj?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
       "https://zdravstvo-srpske.org/o-fondu/o-nama/organi-fonda/",
@@ -722,7 +722,7 @@
     ]
   },
   "https://www.zzobpk.ba/": {
-    "hash": "81483432e172688ebc1498a03f0f3489e32c3dcec794e6f6ab802c86e2dbcf28",
+    "hash": "3e3f7fd96cdae1f10e1b698a97b1d80d260efb5c49355f265677ba30df19003c",
     "links": [
       "https://www.zzobpk.ba/",
       "https://www.zzobpk.ba/zdravstvenoosiguranje/",
@@ -1121,7 +1121,7 @@
     ]
   },
   "https://www.vladatk.kim.ba/": {
-    "hash": "aea02fd5b045b6a33cddba8978eef42eb0242559c5da4bce8a61b22cd17f8656",
+    "hash": "cc45a31af178613e698bc06e9c0c6918e85e817293616475fc6a0c27e417627b",
     "links": [
       "https://www.vladatk.kim.ba/lang/ba",
       "https://www.vladatk.kim.ba/lang/hr",
@@ -1612,7 +1612,7 @@
     ]
   },
   "https://sbk-ksb.gov.ba/": {
-    "hash": "8fac8967b0c6cc57ae6cbe3370519293ccabf3dd1cd91cc76fd521aa793ebe29",
+    "hash": "53b8c8709f66800d2a1e6cc59113cab6940eacb1d4bb5f50d4eb4572812ac88c",
     "links": [
       "https://skupstina.sabor.sbk-ksb.gov.ba/",
       "https://sbk-ksb.gov.ba/index.php/sjednice-vlade",
@@ -1662,7 +1662,7 @@
     ]
   },
   "https://www.vlada-hnz-k.ba/bs": {
-    "hash": "c5fdafda0e18008f7d9ad697cb6c6a1a9f8af9919cb4da4ab1086f0e9f37dcfb",
+    "hash": "7ff5b34c59f961ec08fed0e772ca4fe3f7327191d7c474ad4d20634558eeef8b",
     "links": [
       "https://www.vlada-hnz-k.ba/hr",
       "https://www.vlada-hnz-k.ba/bs",
@@ -1696,7 +1696,7 @@
     ]
   },
   "https://www.zzo.ba/": {
-    "hash": "6cfd76565e2fb4a127ceb6de907c59338270547ea9941416b744df1f5b14c5cc",
+    "hash": "b84f088d9023898dd1b48b3fbe75c53a4bf10e64cfae7fdad8c53a5354cdf168",
     "links": [
       "https://www.zzo.ba/hr/eosiguranik",
       "https://www.zzo.ba/hr/o-zavodu/o-zavodu",
@@ -1816,7 +1816,7 @@
     ]
   },
   "https://mzrss-zzh.com/": {
-    "hash": "87c917a9d3b70b8646124717611286ae3915d50bcb2e1fe9be10990ab73dfa67",
+    "hash": "e24569e547546dcd733ab07117da40ce6d36684ef79f3b9fc61d83e9c38ab727",
     "links": [
       "https://mzrss-zzh.com/cdn-cgi/l/email-protection",
       "https://mzrss-zzh.com/index.php/o-ministarstvu",
@@ -2037,7 +2037,7 @@
     ]
   },
   "https://zzozzh.com/": {
-    "hash": "0b5b36fe12117a10f99df67a1d5d3b28625bf60fd64f582df44452b15a1b278a",
+    "hash": "01beb0725be2782f4694755bef2c946f47c896006f56522ef4e1639b4a98496e",
     "links": [
       "https://zzozzh.com",
       "https://zzozzh.com/osnivanje-i-djelokrug-poslova1/",
@@ -2188,7 +2188,7 @@
     ]
   },
   "https://sbk-ksb.gov.ba/index.php/ministarstva/main-92-ministarstvo-zdravstva-i-socijalne-politike": {
-    "hash": "4ab7356bf4507b059ff6bc438155504594b8e521fd11b17e9df0a3dca46d1238",
+    "hash": "3a4208231ebacfdd0ed5eb7c02a56cfd2abe0554db7d9155da11645a8d06906f",
     "links": [
       "https://skupstina.sabor.sbk-ksb.gov.ba/",
       "https://sbk-ksb.gov.ba/index.php/sjednice-vlade",
