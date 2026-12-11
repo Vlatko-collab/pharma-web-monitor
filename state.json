@@ -157,7 +157,7 @@
     ]
   },
   "https://zzousk.ba/": {
-    "hash": "4a5f6bb673728f354e5ed000c144dd3e8629fe1a78f0d3dcfa7e9b852c99d00b",
+    "hash": "4bd99cc187cc03a5eb98cf49634f21a1358ff638e700e4375c4776ce624a8366",
     "links": [
       "https://www.zzousk.ba/sadrzaj/o-zavodu/1",
       "https://www.zzousk.ba/sadrzaj/direktor/2",
@@ -174,8 +174,8 @@
       "https://zzousk.ba/",
       "https://www.zzousk.ba/sadrzaj/obavezno-osiguranje/14",
       "https://www.zzousk.ba/sadrzaj/ino-osiguranje/15",
-      "https://www.zzousk.ba/sadrzaj/lijecenje-van-kantona/20",
       "https://www.zzousk.ba/sadrzaj/banjsko-lijecenje/16",
+      "https://www.zzousk.ba/sadrzaj/lijecenje-van-kantona/20",
       "https://www.zzousk.ba/sadrzaj/elegitimacija/18",
       "https://www.zzousk.ba/sadrzaj/biomedicinski-pomognuta-oplodnja/19",
       "https://www.zzousk.ba/dokumenti/2",
@@ -199,7 +199,7 @@
     ]
   },
   "https://zdk.ba/vlada": {
-    "hash": "0b577f56629c96fccc96b4496a571a3c320e06048dd027d330e4a5bd2666ecdf",
+    "hash": "05d5a5eed0cfedc7e186de0e87a4a4a9ad9eb34895ef79a87a27b2a588793600",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -268,7 +268,7 @@
     ]
   },
   "https://zdk.ba/ministarstva/ministarstvo-zdravstva": {
-    "hash": "2516ee82c8f9333761fb47e422bed8295cae4f162d48dfe60ea8de0150a297b4",
+    "hash": "095f3429e4392167d4c001694124361d1a5e07370cc0f3bec83a88a658b2a8f0",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -409,7 +409,7 @@
     ]
   },
   "https://fzobrcko.ba/": {
-    "hash": "c718b6791abb82ca77166f5037d125fd9329a1043e94e8b9a678c54febcdc75f",
+    "hash": "b0edaf8fd8f59c08e1d3ce31788b88fb749e96b9240f2ebd96f36a3270ad41b4",
     "links": [
       "https://fzobrcko.ba/",
       "https://fzobrcko.ba/obavezno-osiguranje",
@@ -621,7 +621,7 @@
     ]
   },
   "https://zdravstvo-srpske.org/": {
-    "hash": "2f01a3ce5fc8e95757257e2181246f60245a2b3b619e9932f3bab6b8c9c592eb",
+    "hash": "05f5bad32765213c021e3bec75549946ec8647037d7b7b83da7ad549166b188a",
     "links": [
       "https://www.google.com/maps/place/Health+insurance+fund+of+RS/@44.7720556,17.1810581,17z/data=!3m1!4b1!4m6!3m5!1s0x475e031e0b0be64b:0x2d58e83da825977d!8m2!3d44.7720518!4d17.183633!16s%2Fg%2F1ptwq49wj?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
       "https://zdravstvo-srpske.org/o-fondu/o-nama/organi-fonda/",
@@ -721,7 +721,7 @@
     ]
   },
   "https://www.zzobpk.ba/": {
-    "hash": "15e7dc28fc92086a74648365f341e3db7dce9e8afc497773e78a61bb74fb5d16",
+    "hash": "81483432e172688ebc1498a03f0f3489e32c3dcec794e6f6ab802c86e2dbcf28",
     "links": [
       "https://www.zzobpk.ba/",
       "https://www.zzobpk.ba/zdravstvenoosiguranje/",
@@ -753,7 +753,7 @@
     ]
   },
   "https://vlada.ks.gov.ba/": {
-    "hash": "ad8277d71ea93ce21d7950720a0b3f6d62d994b07f9743976d9065c9f2f63f2a",
+    "hash": "e868ed3d2899e43cfa9e4ad44d3a358fbe07c350d4723951bf9658504449b7e9",
     "links": [
       "https://vlada.ks.gov.ba/",
       "https://www.facebook.com/vladakantonasarajevo/",
@@ -810,6 +810,7 @@
       "https://vlada.ks.gov.ba/preuzimanja/zahtjevi-obrasci",
       "https://vlada.ks.gov.ba/propisi/pojedinacni-akti-sluzbi",
       "https://vlada.ks.gov.ba/propisi/sluzbe",
+      "https://vlada.ks.gov.ba/node/128570",
       "https://vlada.ks.gov.ba/node/128569",
       "https://vlada.ks.gov.ba/node/128568",
       "https://vlada.ks.gov.ba/node/128565",
@@ -830,7 +831,6 @@
       "https://vlada.ks.gov.ba/node/128547",
       "https://vlada.ks.gov.ba/node/128546",
       "https://vlada.ks.gov.ba/node/128545",
-      "https://vlada.ks.gov.ba/node/128544",
       "https://vlada.ks.gov.ba/node/128541",
       "https://vlada.ks.gov.ba/node/128511",
       "https://vlada.ks.gov.ba/node/128506",
@@ -880,11 +880,11 @@
       "https://mpu.ks.gov.ba/node/17342",
       "https://mpu.ks.gov.ba/node/17327",
       "https://mpu.ks.gov.ba/node/17304",
+      "https://mkipgo.ks.gov.ba/aktuelno/obavjestenja/prijedlog-liste-korisnika-sredstava-po-zgradama-za-sanaciju-krovova",
+      "https://mkipgo.ks.gov.ba/aktuelno/obavjestenja/prijedlog-liste-korisnika-sredstava-za-sufinansiranje-povecanja-energijske-0",
       "https://mon.ks.gov.ba/aktuelno/novosti/u-mostaru-odrzana-zavrsna-konferencija-smeqa-projekta",
       "https://mon.ks.gov.ba/aktuelno/novosti/mladi-u-borbi-protiv-digitalnog-nasilja-odgovornost-pocinje-reakcijom",
       "https://mon.ks.gov.ba/aktuelno/novosti/nastavak-realizacije-structuvet-projekta",
-      "https://mon.ks.gov.ba/aktuelno/novosti/16-dana-aktivizma-protiv-rodno-zasnovanog-nasilja-kalendar-aktivnosti-2026-godine",
-      "https://mkipgo.ks.gov.ba/aktuelno/obavjestenja/prijedlog-liste-korisnika-sredstava-za-sufinansiranje-povecanja-energijske-0",
       "https://vlada.ks.gov.ba/sites/default/files/2025-07/NOVI - ProgramradaVladeKantonaSarajevoza2025.godinu.pdf",
       "https://vlada.ks.gov.ba/vlada/sastav-vlade/15",
       "http://www.parlament.ba/",
@@ -1050,7 +1050,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/ministarstvo-zdravstva-i-socijalne-politike/": {
-    "hash": "93b2e9777a33a28083f18b7703a7a561f02002cede350cc72c952b505b1177ba",
+    "hash": "fa1ad004392a89965521ca1ac5dec14ede81315912ba080424c3c904ee6f6d07",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -1096,7 +1096,7 @@
     ]
   },
   "https://www.zzozp.ba/": {
-    "hash": "198b58fe8d3727fa4a7bf52f3f0ff12b3bb3e8835028995e3c9adcd12f4947e4",
+    "hash": "8100ea4ef687e4e3a55fdf87b794cb425972fe77fc99b3bdae9e48e9bc83bd49",
     "links": [
       "https://www.zzozp.ba/",
       "https://www.zzozp.ba/index.php/about",
@@ -1120,7 +1120,7 @@
     ]
   },
   "https://www.vladatk.kim.ba/": {
-    "hash": "659ed9d5d6a5f02d5ddb071da3591fee101cf62323b93caeeeedbdcd454b3c71",
+    "hash": "7de7aecf91ef5105f6838825505b95ea3c92a442bfe80cba3209e41ba3a26721",
     "links": [
       "https://www.vladatk.kim.ba/lang/ba",
       "https://www.vladatk.kim.ba/lang/hr",
@@ -1437,7 +1437,7 @@
     ]
   },
   "https://mztk.ba/": {
-    "hash": "154f9c98af18c3e167bc5df189fa0af48767c670bef796d803c6ffbb4d739958",
+    "hash": "0fc551d7dd95eb12fdbde90d7a76234b5266ffaecfe2e2a528c3803dbf790efa",
     "links": [
       "https://mztk.ba/o-ministarstvu",
       "https://mztk.ba/organizaciona-struktura",
@@ -1472,7 +1472,7 @@
     ]
   },
   "https://bpkg.gov.ba/": {
-    "hash": "1d774c117dd933e89a73b0ae2db29acc0701804581b1a343ba5aa1958bd2f637",
+    "hash": "568aacdfdc9822c80b9eb70be897d57ab213cba8d8b583503236624e5a656a09",
     "links": [
       "https://bpkg.gov.ba/",
       "https://bpkg.gov.ba//kategorija/vijesti",
@@ -1549,12 +1549,12 @@
       "https://bpkg.gov.ba/kategorija/navne-nabavke",
       "https://bpkg.gov.ba/bpk/144903/kantonalni-stambeni-fond",
       "https://bpkg.gov.ba//znacajni-dokumenti/124637/dob-bpk-gorazde-za-period-2024-2026-godina",
+      "https://bpkg.gov.ba/vijesti/163567/u-skupstinsku-proceduru-upucen-prijedlog-odluke-o-davanju-saglasnosti-premiijeru-za-potpisivanje-ugovora-o-dodjeli-finansijske-podrske-iz-budzeta-f-bih/",
       "https://bpkg.gov.ba/vijesti/163553/unapredjenje-saradnje-policijskih-agencija-u-fokusu-sastanka-odrzanog-u-tuzli/",
       "https://bpkg.gov.ba/vijesti/163536/objavljen-javni-konkurs-za-izbor-i-imenovanje-clanova-nezavisnog-odbora-2/",
       "https://bpkg.gov.ba/vijesti/163532/gradu-gorazde-odobreno-50-000-km-za-interventno-rjesavanje-problema-odvoza-i-deponovanja-cvrstog-otpada/",
       "https://bpkg.gov.ba/vijesti/163520/podrska-razvoju-bpk-gorazde-nece-izostati-potvrdjeno-na-radnom-sastanku-u-parlamentu-fbih/",
       "https://bpkg.gov.ba/vijesti/163511/uplacene-naknade-korisnicima-socijalnih-davanja-i-boracke-egzistencijalne-naknade-u-bpk-gorazde-11/",
-      "https://bpkg.gov.ba/vijesti/163505/uprilicen-prijem-za-defektologinju-osnovne-skole-husein-ef-djozo-vildanu-obucu-dobitnicu-nagrade-za-inovativne-nastavnike/",
       "https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde",
       "https://bpkg.gov.ba/bpk/143518/pristup-informacijama",
       "https://bpkg.gov.ba/bpk/143520/borba-protiv-korupcije",
@@ -1611,7 +1611,7 @@
     ]
   },
   "https://sbk-ksb.gov.ba/": {
-    "hash": "fa3f935a10221e1f9cb001caf4f28ee4fc139fffb1f18c924f20839cb265c305",
+    "hash": "f66626ec2c3ea2496b038bfbf29e76f887dff267b8436624c9e876deba22fd42",
     "links": [
       "https://skupstina.sabor.sbk-ksb.gov.ba/",
       "https://sbk-ksb.gov.ba/index.php/sjednice-vlade",
@@ -1661,7 +1661,7 @@
     ]
   },
   "https://www.vlada-hnz-k.ba/bs": {
-    "hash": "b2181acff8428ca679858d3c5205a8419bbcb7d37f6ed63a236d940091f6735e",
+    "hash": "0798764b64e023b57d449258b68f03b423820e041fd62683cc9bf7eb3cacdeca",
     "links": [
       "https://www.vlada-hnz-k.ba/hr",
       "https://www.vlada-hnz-k.ba/bs",
@@ -1696,7 +1696,7 @@
     ]
   },
   "https://www.zzo.ba/": {
-    "hash": "33346a91c2f21ac8a05a2da6cf800e95f017b145826b78a1d9ac9ef82af1af4d",
+    "hash": "6c86fce0d0ed7a70ff7a3fd215d909bbaecffdce5372fdaa6e4d8b6377ee6b6c",
     "links": [
       "https://www.zzo.ba/hr/eosiguranik",
       "https://www.zzo.ba/hr/o-zavodu/o-zavodu",
@@ -1816,7 +1816,7 @@
     ]
   },
   "https://mzrss-zzh.com/": {
-    "hash": "94500f44989127459fbe91babed2651057570f11f2fff5326bc13aedd2242507",
+    "hash": "b14d362ca30f991613bfda1c04658d6aced563ae606b62a8dab96b5e768c24da",
     "links": [
       "https://mzrss-zzh.com/cdn-cgi/l/email-protection",
       "https://mzrss-zzh.com/index.php/o-ministarstvu",
@@ -1974,7 +1974,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/": {
-    "hash": "b5cc324f2d92397867ad6b31bc4fd40b410034c9d4188a9c9da8975e8e657f79",
+    "hash": "0c66a419088851befdd6eceaf73f83bfcc23c98c4e7134be8e84748d573b69ae",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -2010,7 +2010,7 @@
       "https://www.zupanijaposavska.ba/godisnji-program-rada-vlade-zupanije-posavske-za-2026-godinu/",
       "https://www.zupanijaposavska.ba/izvjesce-o-razvoju-s-pregledom-provedbe-strategije-razvoja-zupanije-posavske-2021-2027-za-2024-godinu/",
       "https://www.zupanijaposavska.ba/category/izvjesca-mup-a/",
-      "https://www.zupanijaposavska.ba/pregled-sigurnosnih-dogadaja-za-vremenski-period-od-7-12-10-12-2026-godine/",
+      "https://www.zupanijaposavska.ba/pregled-sigurnosnih-dogadaja-za-vremenski-period-od-7-12-11-12-2026-godine/",
       "https://www.zupanijaposavska.ba/pu-orasje-raspored-lokacija-na-kojima-ce-se-nalaziti-radar-trucam-tronozac-u-razdoblju-od-5-12-11-12-2026-godine/",
       "https://www.zupanijaposavska.ba/pu-odzak-raspored-lokacija-na-kojima-ce-se-nalaziti-radar-trucam-tronozac-u-razdoblju-od-1-12-15-12-2026-godine/",
       "https://www.zupanijaposavska.ba/ps-domaljevac-raspored-lokacija-na-kojima-ce-se-nalaziti-radar-trucam-tronozac-u-razdoblju-od-1-12-27-12-2026-godine/",
@@ -2188,7 +2188,7 @@
     ]
   },
   "https://sbk-ksb.gov.ba/index.php/ministarstva/main-92-ministarstvo-zdravstva-i-socijalne-politike": {
-    "hash": "26ae590991a1aae0f7d3f49d0eb2f89d8dac29ded938220bf104b5dee07d3bc3",
+    "hash": "3e8827855fd74ad500a2d5f1be9be6a43c0fe38815426062da7c988977b2f44e",
     "links": [
       "https://skupstina.sabor.sbk-ksb.gov.ba/",
       "https://sbk-ksb.gov.ba/index.php/sjednice-vlade",
