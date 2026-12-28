@@ -49,7 +49,7 @@
     ]
   },
   "https://zdk.ba/vlada": {
-    "hash": "eb378a752c6cc859e61c2c343ef9830067fe74236cfa9e350b5a32a4e753194f",
+    "hash": "cb62dae8de07022fb8ba6ee33edd5861a4eea0c9295cdbe3cbedb109af0cbac9",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -118,7 +118,7 @@
     ]
   },
   "https://zdk.ba/ministarstva/ministarstvo-zdravstva": {
-    "hash": "16b8f9725e2941ba7af998d43e3a24a79fe3a8364d6a0b5a89a52609c2edaf98",
+    "hash": "f274acca8d790253909e868dedb5dfdd12e198a4986509006af7cb5dc38eff28",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -262,7 +262,7 @@
     ]
   },
   "https://fzobrcko.ba/": {
-    "hash": "87c2acaab62478956a97d9adf6fe76058e49833050989f960dec15a20185d098",
+    "hash": "a989346dbb9ffb46bb921c4349bfc4559d0b5adb7b747b370eb412c9862e7386",
     "links": [
       "https://fzobrcko.ba/",
       "https://fzobrcko.ba/obavezno-osiguranje",
@@ -474,7 +474,7 @@
     ]
   },
   "https://zdravstvo-srpske.org/": {
-    "hash": "5e391ba2f17aa3f170810bdfd643d73d04879a6f1f343aac32b9ac8b54804455",
+    "hash": "364bd9e8266429bfe8b276fd31d461518db0e3439c3dbddef6d5c6dfb90022b3",
     "links": [
       "https://www.google.com/maps/place/Health+insurance+fund+of+RS/@44.7720556,17.1810581,17z/data=!3m1!4b1!4m6!3m5!1s0x475e031e0b0be64b:0x2d58e83da825977d!8m2!3d44.7720518!4d17.183633!16s%2Fg%2F1ptwq49wj?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
       "https://zdravstvo-srpske.org/o-fondu/o-nama/organi-fonda/",
@@ -574,7 +574,7 @@
     ]
   },
   "https://www.zzobpk.ba/": {
-    "hash": "5c22e5603b9d4ec74abff4ba7a9c9ad511379dd8a08968572d1468e8b96eebc7",
+    "hash": "884447dc2b9bad98ef56605e2edd81842d00d5b46491dd7b50937091265915fb",
     "links": [
       "https://www.zzobpk.ba/",
       "https://www.zzobpk.ba/zdravstvenoosiguranje/",
@@ -606,7 +606,7 @@
     ]
   },
   "https://vlada.ks.gov.ba/": {
-    "hash": "a53304f6b49837ed4b295f7317bad61232b742097190369d3987e660bbdf61cc",
+    "hash": "acc5c32d19ec437007d9ddd19751ed4f5e324f8d248c5da2c64730f29e24b0b0",
     "links": [
       "https://vlada.ks.gov.ba/",
       "https://www.facebook.com/vladakantonasarajevo/",
@@ -684,6 +684,7 @@
       "https://vlada.ks.gov.ba/node/128588",
       "https://vlada.ks.gov.ba/node/128586",
       "https://vlada.ks.gov.ba/node/128583",
+      "https://vlada.ks.gov.ba/aktuelnosti/konkursi/interni-oglas-za-popunu-radnog-mjesta-namjestenika-u-strucnoj-sluzbi-vlade-3",
       "https://vlada.ks.gov.ba/node/128600",
       "https://vlada.ks.gov.ba/node/128573",
       "https://vlada.ks.gov.ba/node/128561",
@@ -693,7 +694,6 @@
       "https://vlada.ks.gov.ba/node/128405",
       "https://vlada.ks.gov.ba/node/128404",
       "https://vlada.ks.gov.ba/aktuelnosti/konkursi/javni-oglas-za-popunu-radnog-mjesta-namjestenika-na-neodredeno-vrijeme-u-0",
-      "https://vlada.ks.gov.ba/aktuelnosti/konkursi/interni-oglas-za-popunu-radnog-mjesta-namjestenika-u-strucnoj-sluzbi-vlade-2",
       "https://vlada.ks.gov.ba/web-kamera/ars-aevi-kamera1",
       "https://vlada.ks.gov.ba/web-kamera/ars-aevi-kamera2",
       "https://digitalnaplatforma.ks.gov.ba/portal/apps/dashboards/77fd275cdaf245d2bc95b14a80c2ba43",
@@ -758,7 +758,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/ministarstvo-zdravstva-i-socijalne-politike/": {
-    "hash": "5125e0354fd21117f75fbcfe73a06f771b25b0aea307d344018cefd3ca8c02c9",
+    "hash": "0d770054bf2409ef7990f82913c46e35fe8ed7ae3cba3060652864713b36b76b",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -803,7 +803,7 @@
     ]
   },
   "https://www.zzozp.ba/": {
-    "hash": "4c72bb8f2e90bed06a13161fecf52df8d23a26bb84af354aba317e4198ae2ee7",
+    "hash": "2227cc9eaf9dfcf378a982f15b881d9f65fbb63bf27c8e406b2c8586cbe427ca",
     "links": [
       "https://www.zzozp.ba/",
       "https://www.zzozp.ba/index.php/about",
@@ -827,7 +827,7 @@
     ]
   },
   "https://www.vladatk.kim.ba/": {
-    "hash": "7245b72bcfd55e065eca235c93e2427ed8a711e8a66dedb16ac15afaf689136d",
+    "hash": "3a34b8e9f2562130580d0cbe47b6a008a653579e50c474be9440727efb52e957",
     "links": [
       "https://www.vladatk.kim.ba/lang/ba",
       "https://www.vladatk.kim.ba/lang/hr",
@@ -1143,7 +1143,7 @@
     ]
   },
   "https://mztk.ba/": {
-    "hash": "1e3cc95d754627c7683851bcddb127acd27e33a1032585b636203b48b9e9f5dd",
+    "hash": "f8eb02ab60265fafea9d1d3f3ac21749bdb244b1f84f6ce92f6ba71376dfdb1c",
     "links": [
       "https://mztk.ba/o-ministarstvu",
       "https://mztk.ba/organizaciona-struktura",
@@ -1178,7 +1178,7 @@
     ]
   },
   "https://bpkg.gov.ba/": {
-    "hash": "b91520b486969e102389c2c9000fceab00e2d0b29c54adaedea76cb3ca5dd587",
+    "hash": "deef4eb76ee9179eb8120b01da12cae8549bd8cff1f44925b2c9e25b90401b5b",
     "links": [
       "https://bpkg.gov.ba/",
       "https://bpkg.gov.ba//kategorija/vijesti",
@@ -1281,10 +1281,10 @@
       "https://bpkg.gov.ba/sjednice-skupstine/156729/21-redovna-sjednica-skupstine-bpk-gorazde/",
       "https://bpkg.gov.ba/sjednice-skupstine/156727/godisnja-sjednica-skupstine-bpk-gorazde-3/",
       "https://bpkg.gov.ba/sjednice-skupstine/156713/20-redovna-sjednica-skupstine-bpk-gorazde-2/",
+      "https://bpkg.gov.ba/mup/163918/uprava-policije-informacija-za-period-od-25-12-do-28-12-2026-godine/",
       "https://bpkg.gov.ba/mup/163889/uprava-policije-informacija-za-period-24-25-12-2026-godine/",
       "https://bpkg.gov.ba/mup/163853/uprava-policije-informacija-za-period-23-24-12-2026-godine/",
       "https://bpkg.gov.ba/mup/163823/uprava-policije-informacija-za-period-22-23-12-2026-godine/",
-      "https://bpkg.gov.ba/mup/163800/uprava-policije-informacija-za-period-21-22-12-2026-godine/",
       "https://bpkg.gov.ba/konkursi-oglasi-obavjestenja/163825/oglas-za-izbor-i-imenovanje-clanova-skolskog-odbora-osnovnih-i-srednjih-skola-sa-podrucja-bosansko-podrinjskog-kantona-gorazde/",
       "https://bpkg.gov.ba/konkursi-oglasi-obavjestenja/163541/javni-oglas-za-imenovanje-clanova-nezavisnog-odbora/",
       "https://bpkg.gov.ba/konkursi-oglasi-obavjestenja/162607/ponistenje-javnog-oglas-za-prijem-namjestenika-u-ministarstvu-za-privredu-kantonalna-uprava-za-sumarstvo-bpk-gorazde/",
@@ -1317,7 +1317,7 @@
     ]
   },
   "https://sbk-ksb.gov.ba/": {
-    "hash": "b0788c15d8a3c548310d58b064e982a8817802032e7ca8e48c5797af1a533745",
+    "hash": "b41eecb0cea16d1c85b65acea841e7dd8530046a58a264571b164d43d26b6e15",
     "links": [
       "https://skupstina.sabor.sbk-ksb.gov.ba/",
       "https://sbk-ksb.gov.ba/index.php/sjednice-vlade",
@@ -1367,7 +1367,7 @@
     ]
   },
   "https://www.vlada-hnz-k.ba/bs": {
-    "hash": "393f9cdb9e1231cd108426f8ad2d3adabf8cca1491e015fa3410b00e2c534fbc",
+    "hash": "af0069506c0e833e85ea3027721210952dad22891a58a96236a4edc2486c7a46",
     "links": [
       "https://www.vlada-hnz-k.ba/hr",
       "https://www.vlada-hnz-k.ba/bs",
@@ -1400,7 +1400,7 @@
     ]
   },
   "https://www.zzo.ba/": {
-    "hash": "d7bb5c7562e421c557c61821774f98c2238e056243f50d461bda77fdb9927530",
+    "hash": "ced3d4b95b93a0f10dcad2954dd91d019987df93ee644662a45a47a5465c07c6",
     "links": [
       "https://www.zzo.ba/hr/eosiguranik",
       "https://www.zzo.ba/hr/o-zavodu/o-zavodu",
@@ -1520,7 +1520,7 @@
     ]
   },
   "https://mzrss-zzh.com/": {
-    "hash": "ddc0d229b4ceac3405db285d824e667226ba766e2bb9f05739d332499a681195",
+    "hash": "40d9af210b20e565caa39652163cea44834f0bff00b4f1a05f47561f7fc99055",
     "links": [
       "https://mzrss-zzh.com/cdn-cgi/l/email-protection",
       "https://mzrss-zzh.com/index.php/o-ministarstvu",
@@ -1678,7 +1678,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/": {
-    "hash": "770e106e39bc45fecf1370108694d6fe023e25eb9d9d4bbce3eb5cce01af2849",
+    "hash": "e2978768c78fc357963397d269da09b235b37079a7710e3d31b65036708a081a",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -1725,9 +1725,8 @@
       "https://www.zupanijaposavska.ba/category/ministarstva/ministarstvo-prometa-veza-zastite-okolisa/",
       "https://www.zupanijaposavska.ba/federalna-ministrica-okolisa-i-turizma-u-posjetu-zupaniji-posavskoj/",
       "https://www.zupanijaposavska.ba/category/posavina/",
-      "https://www.zupanijaposavska.ba/turisticka-razglednica-posavine/",
       "https://www.zupanijaposavska.ba/author/admin/",
-      "https://www.zupanijaposavska.ba/domaljevac-samac/",
+      "https://www.zupanijaposavska.ba/turisticka-razglednica-posavine/",
       "https://www.zupanijaposavska.ba/gospodarstvo/",
       "https://www.zupanijaposavska.ba/category/ministarstva/",
       "https://www.facebook.com/zupanijaposavska/",
