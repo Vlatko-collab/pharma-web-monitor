@@ -49,7 +49,7 @@
     ]
   },
   "https://zdk.ba/vlada": {
-    "hash": "1a2bcb625baa31bac10a16761b4d75f9e0862f78652230c6f999ec0a06a7fe5d",
+    "hash": "4602d48bc9a14bde0dee3c0cf1d3217c753e9474d5cc2d8feb323d293c039c0b",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -118,7 +118,7 @@
     ]
   },
   "https://zdk.ba/ministarstva/ministarstvo-zdravstva": {
-    "hash": "25053f2f17b0a3eff1adb0bdfb8901c5a3b5bc45bb70beed05199718ffa6db53",
+    "hash": "0ffdc9c1e642fce2ee20ff39693a6dee3cdd1ab0110c9f24b0628915fa7bb9f0",
     "links": [
       "https://zdk.ba/",
       "https://zdk.ba/skupstina-zdk",
@@ -261,7 +261,7 @@
     ]
   },
   "https://fzobrcko.ba/": {
-    "hash": "28b74e80f90d3389641cacb403aa1bd62415fc1adc14243eb6107a4cd6f16a7e",
+    "hash": "dccfe2a27c52c3c0da37232377500b30aa3ebce8a33441e1ee4f6b0d45742444",
     "links": [
       "https://fzobrcko.ba/",
       "https://fzobrcko.ba/obavezno-osiguranje",
@@ -473,7 +473,7 @@
     ]
   },
   "https://zdravstvo-srpske.org/": {
-    "hash": "cd0bed8a1fef943c7d5179e7075d66d368124c2aee40ed06eb6fd1c547d20574",
+    "hash": "ced4981941e73246a910174e8db893852f4035ae8ae33a7d4af53be30168c84e",
     "links": [
       "https://www.google.com/maps/place/Health+insurance+fund+of+RS/@44.7720556,17.1810581,17z/data=!3m1!4b1!4m6!3m5!1s0x475e031e0b0be64b:0x2d58e83da825977d!8m2!3d44.7720518!4d17.183633!16s%2Fg%2F1ptwq49wj?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
       "https://zdravstvo-srpske.org/o-fondu/o-nama/organi-fonda/",
@@ -573,11 +573,39 @@
     ]
   },
   "https://www.zzobpk.ba/": {
-    "hash": "c6368ffa6607645312f834f92b95b3c2950ceb0e6ade41ce2721a8e91d116c6b",
-    "links": []
+    "hash": "bbcecc27f286fd34018c9dee96e3aa942394c41ec76025bbc3da207a94506805",
+    "links": [
+      "https://www.zzobpk.ba/",
+      "https://www.zzobpk.ba/zdravstvenoosiguranje/",
+      "https://www.zzobpk.ba/obavezno/",
+      "https://www.zzobpk.ba/dobrovoljno-osiguranje/",
+      "https://www.zzobpk.ba/inoosiguranje-2/",
+      "https://www.zzobpk.ba/prijava-na-zdravstveno-osiguranje/",
+      "https://www.zzobpk.ba/zdravstvenazastita/",
+      "https://www.zzobpk.ba/osigurana-lica/",
+      "https://www.zzobpk.ba/sluzbenik-za-zastitu-licnih-podataka/",
+      "https://www.zzobpk.ba/kontakt/lokacija/",
+      "https://www.zzobpk.ba/obavijest-o-radnom-vremenu-zavoda/",
+      "https://www.zzobpk.ba/obavijest-o-terminima-komisija-6/",
+      "https://www.zzobpk.ba/obavijest-o-neradnom-danu-i-terminu-odrzavanja-komisije-za-odobrenje-lijecenja-van-podrucja-bpk-a-gorazde/",
+      "https://www.zzobpk.ba/javni-oglas-za-prijem-u-radni-odnos-5/",
+      "https://www.zzobpk.ba/?query-33-page=2",
+      "https://www.zzobpk.ba/upustva/",
+      "https://www.zzobpk.ba/zakljucci/",
+      "https://www.zzobpk.ba/liste-lijekova-i-ortopedskih-pomagala/",
+      "https://www.zzobpk.ba/finansijski-plan-zavoda/",
+      "https://www.zzobpk.ba/strateski-plan-zavoda/",
+      "https://www.zzobpk.ba/javne-nabavke/",
+      "https://www.zzobpk.ba/ugovaranje/",
+      "https://www.zzobpk.ba/ugovorne-zdravstvene-ustanove/",
+      "https://www.zzobpk.ba/ugovorne-apoteke/",
+      "https://www.zzobpk.ba/pristup-informacijama/",
+      "https://www.zzobpk.ba/organizacija/",
+      "https://zzobpk.ba"
+    ]
   },
   "https://vlada.ks.gov.ba/": {
-    "hash": "f8821a66fc1feb0b46e26f55a8ebb7f88b2e0ed08f8f760a7551d6d2d9ad327e",
+    "hash": "22fc1f264e2ee500ee9bce1280fc8242eab07ad53ad4e4efd043d63584c5f779",
     "links": [
       "https://vlada.ks.gov.ba/",
       "https://www.facebook.com/vladakantonasarajevo/",
@@ -731,7 +759,7 @@
     ]
   },
   "https://www.zupanijaposavska.ba/ministarstvo-zdravstva-i-socijalne-politike/": {
-    "hash": "a02dbafac481f2fd4b8caf8d2cc951d20ea0fd7087c9840a7313498f50fe6ee0",
+    "hash": "ae79378e4b7ce7ba537a0b1e13cb1b36782dd287c4d6e5b4f694b815ea5b92ff",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -777,7 +805,7 @@
     ]
   },
   "https://www.zzozp.ba/": {
-    "hash": "2be4402718196baa2fd96631d10e41fda8960d9923ebd3073f0504ea4654f384",
+    "hash": "9f2f10bfce51c2b2eaff0d7d6ee11352a3a07eaa35b15cd8aea89f3581f742f2",
     "links": [
       "https://www.zzozp.ba/",
       "https://www.zzozp.ba/index.php/about",
@@ -801,7 +829,7 @@
     ]
   },
   "https://www.vladatk.kim.ba/": {
-    "hash": "b2c858f86b7167f20baa25eb03eee92c1da92ce987b10df858b2d1b3b0da3613",
+    "hash": "6559ea1cd83b118e71501d5dcd83684b03f1b160c617130d73e6b093311f4ffe",
     "links": [
       "https://www.vladatk.kim.ba/lang/ba",
       "https://www.vladatk.kim.ba/lang/hr",
@@ -1117,7 +1145,7 @@
     ]
   },
   "https://mztk.ba/": {
-    "hash": "6d3473492974c427171ab6ab3ea90324d3ee722c436bc0117c41a73b721d9fbd",
+    "hash": "b6b656e1f064668cee90c06916064eb05ca51ddfc1a4bdefe77087e2d5401047",
     "links": [
       "https://mztk.ba/o-ministarstvu",
       "https://mztk.ba/organizaciona-struktura",
@@ -1291,7 +1319,7 @@
     ]
   },
   "https://sbk-ksb.gov.ba/": {
-    "hash": "f52dddace9c47267d9a620db35d4c67cd935cab931ee7529c625db39244a1831",
+    "hash": "bae39f486db1c9a693481e4d53af201b5f93008ae2d2c2dabe8dcdd57cbafc89",
     "links": [
       "https://skupstina.sabor.sbk-ksb.gov.ba/",
       "https://sbk-ksb.gov.ba/index.php/sjednice-vlade",
@@ -1341,7 +1369,7 @@
     ]
   },
   "https://www.vlada-hnz-k.ba/bs": {
-    "hash": "74d2e7b06aa10e99a870b46a593eb156b77d35b2c0fa7aedab5fcaffa0eeae8a",
+    "hash": "64793ecac4c302036e40c3ffa242e594d0c8a0f4b434a796eabd52652a844252",
     "links": [
       "https://www.vlada-hnz-k.ba/hr",
       "https://www.vlada-hnz-k.ba/bs",
@@ -1374,7 +1402,7 @@
     ]
   },
   "https://www.zzo.ba/": {
-    "hash": "e69ac1594f43ac2bf743a032a61eeeb308ba268a40c5afc6e8ec463eaa8b1029",
+    "hash": "c1ae4d5ba2246dd8ce7e3c04098966ec61417ffcf60026986eb64efdd205f163",
     "links": [
       "https://www.zzo.ba/hr/eosiguranik",
       "https://www.zzo.ba/hr/o-zavodu/o-zavodu",
@@ -1494,7 +1522,7 @@
     ]
   },
   "https://mzrss-zzh.com/": {
-    "hash": "f66754248899eb3fd8120e58b7dffea341941bbd461f075f69b921e81c440570",
+    "hash": "c0f11020182c492d359716db85d58c2318987bb4b896d1f812471f9f4c822007",
     "links": [
       "https://mzrss-zzh.com/cdn-cgi/l/email-protection",
       "https://mzrss-zzh.com/index.php/o-ministarstvu",
@@ -1525,7 +1553,7 @@
     ]
   },
   "https://www.kzzosa.ba/": {
-    "hash": "b8c8261e8cd281745ff65f101c2902972ba46a5733be2925d35d03ca80401c3c",
+    "hash": "507bb98f889800bb3009017aa711a93f12a4d89ee96af050e564cfb899e00757",
     "links": [
       "https://www.kzzosa.ba/pitanja/",
       "https://ezk.ezoblak.ba/",
@@ -1604,7 +1632,7 @@
     "links": []
   },
   "https://www.zupanijaposavska.ba/": {
-    "hash": "3d45b6706b8eb089fc6d8c8fa09ffbf949b808a15f33c50422b09180b679fe2c",
+    "hash": "144208a3d4052eeea15ac055c14f7800cb7d8117a63367d3d743fe18d64cd95d",
     "links": [
       "https://www.facebook.com/zupanijaposavska",
       "https://www.zupanijaposavska.ba/",
@@ -1650,10 +1678,10 @@
       "https://www.zupanijaposavska.ba/potpisani-ugovori-o-subvencioniranju-prvog-rjesavanja-stambenog-pitanja-mladih-obitelji/",
       "https://www.zupanijaposavska.ba/odrzana-ii-redovita-sjednica-skupstine-zupanije-posavske-2/",
       "https://www.zupanijaposavska.ba/category/posavina/",
-      "https://www.zupanijaposavska.ba/gospodarstvo/",
       "https://www.zupanijaposavska.ba/author/admin/",
       "https://www.zupanijaposavska.ba/domaljevac-samac/",
       "https://www.zupanijaposavska.ba/turisticka-razglednica-posavine/",
+      "https://www.zupanijaposavska.ba/gospodarstvo/",
       "https://www.zupanijaposavska.ba/category/ministarstva/",
       "https://www.facebook.com/zupanijaposavska/",
       "https://www.zupanijaposavska.ba/category/vijesti/",
@@ -1764,11 +1792,59 @@
     ]
   },
   "https://www.vladahbz.com/ministarstva/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/": {
-    "hash": "32f285955a751990c47475f1a493aa7921e958bf27b887df2f6be0d519105797",
-    "links": []
+    "hash": "da464fe42b40d682318ce3b96129208280236198bbb91efb5cd64c4431ef1d22",
+    "links": [
+      "https://www.vladahbz.com/ministarstva/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/",
+      "https://www.vladahbz.com/membership-login/",
+      "https://www.vladahbz.com/",
+      "https://www.vladahbz.com/ministarstvo-financija/aktivnosti-ministarstva/",
+      "https://www.vladahbz.com/ministarstvo-gospodarstva/aktivnosti-ministarstva/",
+      "https://www.vladahbz.com/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/aktivnosti-ministarstva/",
+      "https://www.vladahbz.com/ministarstvo-poljoprivrede-vodoprivrede-i-sumarstva/aktivnosti-ministarstva/",
+      "https://www.vladahbz.com/ministarstvo-pravosuda-i-uprave/aktivnosti-ministarstva/",
+      "https://www.vladahbz.com/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/aktivnosti-ministarstva/",
+      "https://www.vladahbz.com/ministarstvo-unutarnjih-poslova/aktivnosti-ministarstva/",
+      "https://www.vladahbz.com/ministarstvo-znanosti-prosvjete-kulture-i-sporta/aktivnosti-ministarstva/",
+      "https://www.vladahbz.com/ured-predsjednika-vlade/",
+      "https://www.vladahbz.com/strucne-sluzbe-vlade/",
+      "https://www.vladahbz.com/ured-za-zakonodavstvo/",
+      "https://www.vladahbz.com/uprava-za-inspekcijske-poslove/",
+      "https://www.vladahbz.com/uprava-za-pitanja-branitelja/",
+      "https://www.vladahbz.com/uprava-za-ceste/",
+      "https://www.vladahbz.com/uprava-za-geodetske-i-imovinsko-pravne-poslove/",
+      "https://www.vladahbz.com/uprava-civilne-zastite/",
+      "https://www.vladahbz.com/sluzba-za-odnose-s-javnoscu/",
+      "https://www.vladahbz.com/direkcija-za-robne-rezerve/",
+      "https://www.vladahbz.com/agencija-za-privatizaciju/",
+      "https://www.vladahbz.com/zupanijski-zavod-za-pruzanje-pravne-pomoci/",
+      "https://www.vladahbz.com/zupanijsko-javno-pravobraniteljstvo/",
+      "https://www.vladahbz.com/ured-za-borbu-protiv-korupcije-hercegbosanske-zupanije/",
+      "https://www.vladahbz.com/kategorija/odrzane-sjednice/",
+      "https://www.vladahbz.com/javni-pozivi/",
+      "https://www.vladahbz.com/poticaji/",
+      "https://www.vladahbz.com/javni-natjecaji/",
+      "https://www.vladahbz.com/pozivi/",
+      "https://www.vladahbz.com/pitajte-vladu/postavite-pitanje",
+      "https://www.vladahbz.com/pitajte-vladu/",
+      "https://www.vladahbz.com/narodne-novine/",
+      "https://www.vladahbz.com/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/",
+      "https://www.vladahbz.com/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/dokumenti/",
+      "https://www.vladahbz.com/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/propisi-ministarstva/",
+      "https://www.vladahbz.com/o-zupaniji/",
+      "https://www.vladahbz.com/povijest-zupanije/",
+      "https://www.vladahbz.com/proracun/",
+      "https://www.vladahbz.com/vlada/",
+      "https://www.vladahbz.com/strategija-razvoja/",
+      "https://www.vladahbz.com/eu-integracije/",
+      "https://www.vladahbz.com/interreg-ipa-program/",
+      "https://www.vladahbz.com/korisni-linkovi/",
+      "https://www.facebook.com/profile.php?id=100069118363781",
+      "https://www.youtube.com/channel/UCJHe3u9F5Pqb3MC2dMFU94Q",
+      "https://www.facebook.com/Vlada-Hercegbosanske-%C5%BEupanije-478947822260693/"
+    ]
   },
   "https://sbk-ksb.gov.ba/index.php/ministarstva/main-92-ministarstvo-zdravstva-i-socijalne-politike": {
-    "hash": "81f77393295fb3ee80f7eea4e13bdbe6fcb8186421a73daef50c30f7863ae156",
+    "hash": "f001fcc1a9af140cd24e9ae61cf879528600c4ad6edd2d2d20a61e7a84a4f921",
     "links": [
       "https://skupstina.sabor.sbk-ksb.gov.ba/",
       "https://sbk-ksb.gov.ba/index.php/sjednice-vlade",
